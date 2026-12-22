@@ -2,6 +2,10 @@
 
 An Arduino-based sensor-integration prototype for obstacle, surface-change, temperature, and fall-event alerts. It combines ultrasonic, infrared, temperature, and accelerometer input with a buzzer and RGB status LED.
 
+[![Illustrated example of the Arduino vest responding to an obstacle 35 cm away.](docs/preview.svg)](docs/preview.svg)
+
+**Example reading** · With no higher-priority alert, an obstacle at 35 cm triggers the green LED and a 1,400 Hz buzzer pulse. [Check the sensor rules](code.c).
+
 **Stack:** Arduino Uno · C++ / Arduino APIs · I²C · MPU6050 · HC-SR04 · DHT11
 
 ## Sensor behavior
